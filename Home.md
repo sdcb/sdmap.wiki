@@ -1,3 +1,3 @@
 Welcome to the sdmap wiki!
 
-`https://github.com/sdcb/sdmap/wiki/Common-macros`
+[Common macros](https://github.com/sdcb/sdmap/wiki/Common-macros)
