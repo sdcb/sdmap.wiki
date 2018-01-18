@@ -9,7 +9,9 @@
 * #isNotNull
 * #isEqual
 
-`sql v1{#isEqual<YourPropertyHere, "TheValueYouWantToCompare">}`
+`sql v1{#isEqual<YourPropertyHere, "TheValueYouWantToCompare"> {
+SQL Statement here
+ }}`
 
 * #isNotEqual
 * #isLike
