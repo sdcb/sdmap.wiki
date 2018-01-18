@@ -1,0 +1,1 @@
+[core] The ! operator priority lower than && || ([#7](https://github.com/sdcb/sdmap/issues/7))
