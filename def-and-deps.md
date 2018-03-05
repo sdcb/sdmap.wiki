@@ -15,3 +15,7 @@ If `Condition` satisfied, `deps<A>` will auto enable `#def<A>`, and the final re
 A text here
 Condition text here
 ```
+
+Otherwise, the final result is(nothing):
+```
+```
