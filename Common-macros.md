@@ -27,22 +27,4 @@ iterate for a property for query object, example:
 
 `sql v1{#each<A, ',', sql{#prop<Id> #prop<Name>}}`
 
-* #def/#deps
-
-`#def` and `#deps` are used to define dependencies for complex query like A will automatically enables B, when meets certain conditions. 
-
-For example:
-```
-#def<A, "A text here">
-#if(Condition)
-{
-    #deps<A>
-    Condition text here
-}
-```
-
-If `Condition` satisfied, `deps<A>` will auto enable `#def<A>`, and the final result is:
-```
-A text here
-Condition text here
-```
+* [#def/#deps](https://github.com/sdcb/sdmap/wiki/%23def-and-%23deps)
