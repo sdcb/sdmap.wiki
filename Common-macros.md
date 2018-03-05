@@ -27,4 +27,4 @@ iterate for a property for query object, example:
 
 `sql v1{#each<A, ',', sql{#prop<Id> #prop<Name>}}`
 
-* [#def/#deps](https://github.com/sdcb/sdmap/wiki/%23def-and-%23deps)
+* [#def/#deps](https://github.com/sdcb/sdmap/wiki/def-and-deps)
