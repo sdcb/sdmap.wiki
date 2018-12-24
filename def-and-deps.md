@@ -34,4 +34,4 @@ sql v2
     #deps<K>
 }
 ```
-When `A==true`, should include v2, but K *Won't* be enabled by `#deps`.
+When `A==true`, should include `v2`, but `K` *Won't* be enabled by `#deps`.
