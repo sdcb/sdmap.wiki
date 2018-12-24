@@ -19,6 +19,3 @@ Condition text here
 Otherwise, the final result is(nothing):
 ```
 ```
-
-## Remark
-Only top-level #def can be processed.
