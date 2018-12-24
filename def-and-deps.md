@@ -36,7 +36,7 @@ sql v2
 ```
 When `A==true`, should include `v2`, but `K` *Won't* be enabled by `#deps`.
 
-# `#def`/`#deps` can be processed in direct `#include<>`: 
+* `#def`/`#deps` can be processed in direct `#include<>`: 
 ```
 sql v1 { #include<v2> }
 sql v2 { #def<K, 'Test'> #deps<K> }
