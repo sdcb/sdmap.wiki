@@ -14,8 +14,9 @@
   * add content if has property: `#hasProp<PropertyName, sql {content if has prop}>`
 * #isEmpty
 * #isNotEmpty
-  * add content if has property **AND** property value is not empty/null: `#isNotEmpty<PropertyName, sql {content if has prop}>`
+  * add content if property value is not empty/null: `#isNotEmpty<PropertyName, sql {content if has prop}>`
   * If property value is array, then zero-length array is evaluated as empty.
+  * If property is not defined, a error will be prompted.
 * #isNull
 * #isNotNull
   * add content if has property **AND** property value is not null: `#isNotNull<PropertyName, sql {content if has prop}>`
